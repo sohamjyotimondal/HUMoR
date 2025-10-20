@@ -1,0 +1,5 @@
+brain-tumor-segmentation.zip
+unetr_student/
+unetr_teacher/
+brain-tumor-segmentation/
+__pycache__/
